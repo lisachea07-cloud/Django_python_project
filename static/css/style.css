@@ -1,0 +1,135 @@
+/* =========================================================
+   ENHANCED MODERN SHOP UX/UI (OVERRIDES DEFAULT LOOK)
+   ========================================================= */
+
+/* 1. Soft Warm Background & Clean Font */
+body {
+    background-color: #f1f5f9 !important;
+    color: #1e293b !important;
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif !important;
+}
+
+/* 2. Modern Sticky Header */
+header {
+    background: linear-gradient(to right, #ffffff, #f8fafc) !important;
+    border-bottom: 2px solid #e2e8f0 !important;
+    box-shadow: 0 4px 12px rgba(15, 23, 42, 0.06) !important;
+}
+
+header a[href*="product_list"] {
+    color: #4f46e5 !important;
+    font-size: 1.4rem !important;
+    font-weight: 800 !important;
+}
+
+/* Cart Button */
+header a.inline-flex {
+    background-color: #eef2ff !important;
+    border-color: #c7d2fe !important;
+    color: #3730a3 !important;
+    border-radius: 9999px !important;
+    padding: 0.45rem 1rem !important;
+    transition: all 0.2s ease !important;
+}
+
+header a.inline-flex:hover {
+    background-color: #4f46e5 !important;
+    color: #ffffff !important;
+    transform: translateY(-2px);
+}
+
+/* 3. Search Bar & Form Inputs */
+input[type="text"],
+input[type="email"],
+input[type="number"],
+input[type="tel"],
+textarea,
+select {
+    width: 100% !important;
+    padding: 0.65rem 1rem !important;
+    border: 1.5px solid #cbd5e1 !important;
+    border-radius: 0.65rem !important;
+    background-color: #ffffff !important;
+    font-size: 0.95rem !important;
+    transition: all 0.2s ease !important;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+    outline: none !important;
+    border-color: #4f46e5 !important;
+    box-shadow: 0 0 0 4px rgba(79, 70, 229, 0.15) !important;
+}
+
+/* Django Form Labels */
+form p {
+    margin-bottom: 1.1rem !important;
+}
+
+form label {
+    display: block !important;
+    font-weight: 600 !important;
+    color: #334155 !important;
+    margin-bottom: 0.35rem !important;
+}
+
+/* 4. Primary Buttons */
+button[type="submit"],
+input[type="submit"],
+.btn-primary {
+    background: linear-gradient(135deg, #4f46e5, #6366f1) !important;
+    color: #ffffff !important;
+    border: none !important;
+    border-radius: 0.6rem !important;
+    padding: 0.6rem 1.25rem !important;
+    font-weight: 600 !important;
+    box-shadow: 0 4px 10px rgba(79, 70, 229, 0.25) !important;
+    transition: all 0.2s ease !important;
+}
+
+button[type="submit"]:hover,
+input[type="submit"]:hover {
+    background: linear-gradient(135deg, #4338ca, #4f46e5) !important;
+    transform: translateY(-2px) !important;
+    box-shadow: 0 6px 16px rgba(79, 70, 229, 0.35) !important;
+}
+
+/* 5. Product Cards */
+main .border {
+    background-color: #ffffff !important;
+    border-radius: 1rem !important;
+    border: 1px solid #e2e8f0 !important;
+    box-shadow: 0 4px 10px rgba(15, 23, 42, 0.04) !important;
+    transition: all 0.25s ease !important;
+}
+
+main .border:hover {
+    transform: translateY(-4px) !important;
+    border-color: #a5b4fc !important;
+    box-shadow: 0 12px 24px rgba(79, 70, 229, 0.12) !important;
+}
+
+main img {
+    border-radius: 0.75rem !important;
+}
+
+/* 6. Cart & Order Tables */
+table {
+    background-color: #ffffff !important;
+    border-radius: 0.85rem !important;
+    overflow: hidden !important;
+    box-shadow: 0 4px 12px rgba(15, 23, 42, 0.05) !important;
+}
+
+th {
+    background-color: #eef2ff !important;
+    color: #312e81 !important;
+    font-weight: 700 !important;
+    padding: 0.9rem 1rem !important;
+}
+
+td {
+    padding: 0.9rem 1rem !important;
+    border-bottom: 1px solid #f1f5f9 !important;
+}
